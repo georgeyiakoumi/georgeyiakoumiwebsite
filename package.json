@@ -69,7 +69,7 @@
     "@storybook/addon-docs": "^10.6.7",
     "@storybook/addon-mcp": "^0.6.0",
     "@storybook/addon-vitest": "^10.6.7",
-    "@storybook/nextjs": "^10.6.7",
+    "@storybook/nextjs": "^11.0.5",
     "@storybook/nextjs-vite": "^10.6.7",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^7.0.1",
